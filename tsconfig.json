@@ -1,0 +1,23 @@
+{
+	"compilerOptions": {
+		"esModuleInterop": true,
+		"outDir": "./.tsbuild/",
+		"sourceMap": false,
+		"target": "es2019",
+		"module": "commonjs",
+		"rootDir": "./",
+		"removeComments": true,
+		"noImplicitAny": true,
+		"strictPropertyInitialization": true,
+		"strictNullChecks": true,
+		"moduleResolution": "node",
+		"skipLibCheck": true,
+		"types": [
+			"node",
+			"@wdio/globals/types",
+			"@wdio/cucumber-framework",
+			"expect-webdriverio"
+		]
+	},
+	"include": ["./test/**/**/*.ts", "./src/**/**/*.ts"]
+}

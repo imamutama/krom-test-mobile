@@ -1,0 +1,15 @@
+export const checkoutPage: { [key: string]: any } = {
+    input_fullname: `id:fullNameET`,
+    input_address_1: `id:address1ET`,
+    input_address_2: `id:address2ET`,
+    input_city: `id:cityET`,
+    input_state: `id:stateET`,
+    input_zip: `id:zipET`,
+    input_country: `id:countryET`,
+    btn_payment: `id:paymentCV`,
+    card_name: `id:nameET`,
+    card_number: `id:cardNumberET`,
+    card_date: `id:expirationDateET`,
+    card_security: `id:securityCodeET`,
+    btn_pay_order: `id:paymentBtn`,
+};  

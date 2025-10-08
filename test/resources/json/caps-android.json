@@ -1,0 +1,17 @@
+{
+	"platformName": "Android",
+	"appium:deviceName": "emulator-5554",
+	"appium:platformVersion": "15.0",
+	"appium:udid": "emulator-5554",
+	"appium:automationName": "UiAutomator2",
+	"appium:app": "./apk/test.apk",
+	"appium:appPackage": "com.saucelabs.mydemoapp.android",
+	"appium:appActivity": "com.saucelabs.mydemoapp.android.view.activities.SplashActivity",
+	"appium:ensureWebviewsHavePages": true,
+	"appium:nativeWebScreenshot": true,
+	"appium:newCommandTimeout": 3600,
+	"appium:connectHardwareKeyboard": true,
+	"appium:noReset": false,
+	"appium:fullReset": true,
+	"appium:autoGrantPermissions": true
+}
